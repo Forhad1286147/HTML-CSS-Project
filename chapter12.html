@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 12: CSS Selectors</title>
+   <link rel="stylesheet" href="css/chapter12.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Chapter 12: CSS Selectors</h1>
+    </header>
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <section id="universal-selector">
+        <h2>12.1 Universal Selector</h2>
+        <p>The universal selector (*) applies to all elements in the document.</p>
+        <p>Optional Text : The second flat features a modern open-plan kitchen and dining area.</p>
+    </section>
+
+    <section id="type-selector">
+        <h2>12.2 Type Selector</h2>
+        <p>This section uses a type selector to style all <code>h2</code> elements.</p>
+        <p>
+            Optional Text : The second flat features a modern open-plan kitchen and dining area.
+        </p>
+    </section>
+
+    <section id="id-selector">
+        <h2 id="special">12.3 ID Selector</h2>
+        <p>This section uses an ID selector to style a specific element with the id <code>special</code>.</p>
+    </section>
+
+    <section id="class-selector">
+        <h2>12.4 Class Selector</h2>
+        <p class="highlight">This paragraph uses a class selector to apply the <code>highlight</code> class.</p>
+    </section>
+
+    <section id="multiple-class-selector">
+        <h2>12.5 Multiple-class Selector</h2>
+        <p class="border highlight">This paragraph uses multiple-class selectors to apply both <code>border</code> and <code>highlight</code> classes.</p>
+    </section>
+
+    <section id="css-pseudo-class">
+        <h2>12.6 CSS Pseudo-class</h2>
+
+        <h3>12.6.1 Status of Links</h3>
+        <h4>12.6.1.1 :link</h4>
+        <p><a href="www.isdb.bd.com">www.isdb.bd.com</a></p>
+
+        <h4>12.6.1.2 :visited</h4>
+        <p><a href="#type-selector">Visited link example</a></p>
+
+        <h3>12.6.2 Cursor Interaction</h3>
+        <h4>12.6.2.1 :focus</h4>
+        <p><input type="text" placeholder="Focus on this input"></p>
+
+        <h4>12.6.2.2 :hover</h4>
+        <p><a href="#">Hover over this link</a></p>
+
+        <h4>12.6.2.3 :active</h4>
+        <p><a href="#">Click on this link</a></p>
+    </section>
+    <section id="form-validation">
+        <h2>12.6.4 Form Validation</h2>
+        <h3>12.6.4.1 :invalid</h3>
+        <form action="">
+            <p>This text input must be a three-letter code:</p>
+            <input type="text" name="code" pattern="[A-Za-z]{3}"
+            title="Three letter code." value="" placeholder="invalid input"  />
+            </form>
+
+        <h3>12.6.4.2 :required</h3>
+        <form action="">
+            <p>This text input is required:</p>
+            <input type="text" placeholder="Required input" required>
+            </form>
+       
+
+        <h3>12.6.4.3 :out-of-range</h3>
+        <input type="number" min="1" max="10" value="20">
+    </section>
+
+    <section id="child-elements">
+        <h2>12.6.5 Child Elements</h2>
+        <h3>12.6.5.1 :first-child</h3>
+        <p>This is the first child paragraph.</p>
+        <p>This is another paragraph.</p>
+
+        <h3>12.6.5.2 :last-child</h3>
+        <p>This is another paragraph.</p>
+        <p>This is the last child paragraph.</p>
+
+        <h3>12.6.5.3 :nth-child(N)</h3>
+        <p>This is the first child paragraph.</p>
+        <p>This is the second child paragraph.</p>
+        <p>This is the third child paragraph.</p>
+
+        <h3>12.6.5.4 :nth-last-child(N)</h3>
+        <p>This is the first child paragraph.</p>
+        <p>This is the second last child paragraph.</p>
+        <p>This is the last child paragraph.</p>
+
+        <h3>12.6.5.5 :only-child</h3>
+        <div>
+            <p>This is the only child paragraph.</p>
+        </div>
+    </section>
+
+    <section id="type-of-elements">
+        <h2>12.6.6 Type of Elements</h2>
+        <h3>12.6.6.1 :first-of-type</h3>
+        <p>This is the first of its type paragraph.</p>
+
+        <h3>12.6.6.2 :last-of-type</h3>
+        <p>This is the last of its type paragraph.</p>
+
+        <h3>12.6.6.3 :nth-of-type(N)</h3>
+        <p>This is the first of its type paragraph.</p>
+        <p>This is the second of its type paragraph.</p>
+        <p>This is the third of its type paragraph.</p>
+
+        <h3>12.6.6.4 :nth-last-of-type(N)</h3>
+        <p>This is the first of its type paragraph.</p>
+        <p>This is the second last of its type paragraph.</p>
+        <p>This is the last of its type paragraph.</p>
+
+        <h3>12.6.6.5 :only-of-type</h3>
+        <div>
+            <p>This is the only paragraph of its type in this div.</p>
+        </div>
+    </section>
+
+    <section id="others-pseudo-classes">
+        <h2>12.6.7 Others Pseudo-classes</h2>
+        <h3>12.6.7.1 :root</h3>
+        <p>The :root pseudo-class is used to style the root element of the document.</p>
+
+        <h3>12.6.7.2 :empty</h3>
+        <div></div>
+
+        <h3>12.6.7.3 :target</h3>
+        <p id="example-target">This paragraph will be highlighted when targeted by a link.</p>
+        <a href="#example-target">Target this paragraph</a>
+
+        <h3>12.6.7.4 :not(selector)</h3>
+        <p class="special">This is a special paragraph.</p>
+        <p>This paragraph is not special.</p>
+    </section>
+
+    <section id="pseudo-class-chain">
+        <h2>12.6.8 Pseudo-class Chain</h2>
+        <div class="pseudo-chain">
+            <p>This is a paragraph.</p>
+            <p>This is another paragraph.</p>
+        </div>
+    </section>
+    <section id="pseudo-element">
+        <h2>12.7 CSS Pseudo-element</h2>
+        <h3>12.7.1 ::first-letter</h3>
+        <p>This is a paragraph with the first letter styled differently.</p>
+
+        <h3>12.7.2 ::first-line</h3>
+        <p>This is a paragraph where the first line is styled differently from the rest of the text.</p>
+
+        <h3>12.7.3 ::before</h3>
+        <p>This is a paragraph with a ::before pseudo-element.</p>
+        <p>
+            <label class="required">Username: </label>
+            <input type="text" />
+            </p>
+            <p>
+            <label>Email: </label>
+            <input type="text" />
+            </p>
+
+        <h3>12.7.4 ::after</h3>
+        <p>This is a paragraph with an ::after pseudo-element.</p>
+        <p>
+            <label class="required2">Username: </label>
+            <input type="text" />
+            </p>
+            <p>
+            <label>Email: </label>
+            <input type="text" />
+            </p>
+
+        <h3>12.7.5 ::selection</h3>
+        <p>Select some text in this paragraph to see the ::selection pseudo-element in action.</p>
+    </section>
+
+    <section id="combined-selector">
+        <h2>12.8 CSS Combined Selector</h2>
+
+        <h3>12.8.1 Descendant selector</h3>
+        <div>
+            <p>This paragraph is a descendant of a div.</p>
+        </div>
+
+        <h3>12.8.2 Child Selector</h3>
+        <div>
+            <p>This paragraph is a direct child of a div.</p>
+        </div>
+
+        <h3>12.8.3 Adjacent Sibling Selector</h3>
+        <h2>Heading</h2>
+        <p>This paragraph is an adjacent sibling to the h2 element.</p>
+
+        <h3>12.8.4 General Sibling Selector</h3>
+        <h2>Heading</h2>
+        <p>This paragraph is a general sibling to the h2 element.</p>
+    </section>
+
+    <section id="attribute-selector">
+        <h2>12.9 CSS Attribute Selector</h2>
+
+        <h3>12.9.1 [attribute]</h3>
+        <input type="text" placeholder="Attribute selector example">
+
+        <h3>12.9.2 [attribute="value"]</h3>
+        <input type="text" value="Text" placeholder="Attribute value selector example">
+
+        <h3>12.9.3 [attribute|="value"]</h3>
+        <p lang="en-US">This paragraph has a lang attribute with a value of "en-US".</p>
+
+        <h3>12.9.4 [attribute~="value"]</h3>
+        <p class="highlight special">This paragraph has a class attribute with multiple values.</p>
+        <p>[class~="word"] { color: red; }</p>
+        <p class="word">Word class: "word"</p>
+        <p class="highlight word">Word class: "highlight word"
+        </p>
+        <p class="word highlight">Word class: "word highlight"
+        </p>
+        <p class="highlight-word">Word class: "highlight-word"</p>
+        <p class="word-highlight">Word class: "word-highlight"</p>
+        <p class="words">Word class: "words"</p>
+
+        <h3>12.9.5 [attribute^="value"]</h3>
+        <a href="https://isdb.bd.com">Link starting with "https"</a>
+        <p>[class^="word"] { color: red; }</p>
+        <p class="word">Word class: "word"</p>
+        <p class="highlight word">Word class: "highlight word"</p>
+        <p class="word highlight">Word class: "word highlight"
+        </p>
+        <p class="highlight-word">Word class: "highlight-word"</p>
+        <p class="word-highlight">Word class: "word-highlight"
+        </p>
+        <p class="words">Word class: "words"</p>
+
+        <h3>12.9.6 [attribute$="value"]</h3>
+        <a href="https://isdb.bd..com">Link ending with ".com"</a>
+        <p>[class^="word"] { color: red; }</p>
+        <p class="word">Word class: "word"</p>
+        <p class="highlight word">Word class: "highlight word"</p>
+        <p class="word highlight">Word class: "word highlight"
+        </p>
+        <p class="highlight-word">Word class: "highlight-word"</p>
+        <p class="word-highlight">Word class: "word-highlight"
+        </p>
+        <p class="words">Word class: "words"</p>
+
+        <h3>12.9.7 [attribute*="value"]</h3>
+        <a href="https://isdb.bd..com">Link containing "example"</a>
+        <p class="word">Word class: "word"</p>
+        <p class="highlight word">Word class: "highlight word"</p>
+        <p class="word highlight">Word class: "word highlight"</p>
+        <p class="highlight-word">Word class: "highlight-word"</p>
+        <p class="word-highlight">Word class: "word-highlight"</p>
+        <p class="words">Word class: "words"</p>
+    </section>
+    <section id="selector-grouping">
+        <h2>12.10 Selector Grouping</h2>
+        <p>Selector grouping allows you to apply the same style to multiple selectors. By separating each selector with a comma, you can group them together and apply a common style.</p>
+
+        <p>In this example, the styles for <code>&lt;h2&gt;</code>, <code>&lt;p&gt;</code>, and elements with the class <code>.highlight</code> are grouped together and share the same style rules.</p>
+
+        <h2>This is an H2 Element</h2>
+        <p>This is a paragraph element styled using the selector grouping.</p>
+        <p class="highlight">This paragraph element has additional styling due to the <code>.highlight</code> class.</p>
+    </section>
+    <nav class="bottom-nav">
+        <a href="chapter11.html">← Previous Chapter</a>
+        <a href="chapter13.html">Next Chapter →</a>
+    </nav>
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+
+</body>
+</html>

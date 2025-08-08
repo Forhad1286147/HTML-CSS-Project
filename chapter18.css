@@ -1,0 +1,162 @@
+header {
+    background: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+.container {
+    border: 1px solid rgb(0, 0, 0);
+    width: 350px;
+    height: 120px;
+}
+.inline-blocks {
+    display: inline-block;
+    border: 1px solid red;
+    height: 40px;
+}
+.normal-blocks {
+    border: 1px solid blue;
+}
+
+.hidden {
+    display: none;
+}
+.invisible {
+    visibility: hidden;
+}
+
+.object-fit-cover {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.cursor-pointer {
+        cursor: pointer;
+}
+.cursor-default {
+    cursor: default;
+}
+
+.overflow-visible {
+    overflow: visible;
+    height: 50px;
+    border: 1px solid black;
+}
+.overflow-hidden {
+    overflow: hidden;
+    height: 50px;
+    border: 1px solid black;
+}
+.overflow-scroll {
+    overflow: scroll;
+    height: 50px;
+    border: 1px solid black;
+}
+.overflow-auto {
+    overflow: auto;
+    height: 50px;
+    border: 1px solid black;
+}
+
+.opacity-50 {
+    opacity: 0.5;
+}
+
+.text-shadow {
+     text-shadow: 2px 2px 5px red;
+}
+.box-shadow {
+    box-shadow: 5px 5px 10px gray;
+    padding: 10px;
+}
+
+.To-let {
+    column-count: 3;
+    column-gap: 40px;
+    column-rule-style: solid;
+    column-rule-width: 1px;
+    column-rule-color: black;
+}
+.To-let2{
+    column-count: 3;
+    column-gap: 40px;
+    column-rule: 1px solid black;
+    column-width: 200px;
+}   
+  
+.table {
+    width: 100%;
+     border-collapse: collapse;
+}
+.table th, .table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+.table-sizing th, .table-sizing td {
+     width: 25%;
+}
+.table-alignment th, .table-alignment td {
+     text-align: center;
+}
+
+   
+.list-item-markers {
+    list-style-type: square;
+}
+.position-list-item-markers {
+    list-style-position: inside;
+}
+
+ 
+.move-element {
+     transform: translate(50px, 100px);
+}
+.scale-element {
+    transform: scale(1.5);
+}
+.rotate-element {
+    transform: rotate(45deg);
+}
+.skew-element {
+    margin-top:40px ;
+    transform: skew(20deg, 10deg);
+}
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+  
+.bottom-nav a {
+    text-decoration: none;
+    color: white;
+    background: #0073e6;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+  
+.bottom-nav a:hover {
+    background: #005bb5;
+}
+  
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0073e6;
+    color: white;
+    margin-top: 20px;
+}

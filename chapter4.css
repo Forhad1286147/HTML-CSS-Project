@@ -1,0 +1,223 @@
+/* Chapter 4 - Semantic HTML */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #0073e6;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0073e6;
+}
+
+blockquote {
+  font-style: italic;
+  background: #eef;
+  border-left: 4px solid #0073e6;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+address {
+  font-style: normal;
+  background: #eef;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* FAQ Section Styling */
+.faq-section {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+.faq-container {
+  padding: 10px;
+}
+
+.faq-item {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: background 0.3s ease-in-out;
+}
+
+.faq-item:hover {
+  background: #eef;
+}
+
+summary {
+  font-weight: bold;
+  color: #0073e6;
+  outline: none;
+}
+
+.faq-item p {
+  margin: 5px 0 0;
+  padding: 5px;
+  color: #333;
+}
+
+/* Individual FAQ IDs for Future Styling */
+#faq-course-name summary { color: #d63384; }
+#faq-course-duration summary { color: #fd7e14; }
+#faq-course-modules summary { color: #20c997; }
+#faq-course-qualification summary { color: #0d6efd; }
+
+
+
+figure {
+  text-align: center;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #666;
+}
+
+.example {
+  padding: 10px;
+  background: #eef;
+  border-left: 4px solid #0073e6;
+  margin-bottom: 15px;
+}
+
+/* Semantic Layout Section */
+.semantic-layout {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Layout Container */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Header, Nav, Footer */
+#semantic-header,
+#semantic-footer {
+  background: #0073e6;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* Navigation */
+#semantic-nav {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+#semantic-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+#semantic-nav ul li {
+  display: inline;
+}
+
+#semantic-nav ul li a {
+  text-decoration: none;
+  color: #0073e6;
+  font-weight: bold;
+}
+
+/* Main Content Area */
+.main-content {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Section, Article, Aside */
+#semantic-section,
+#semantic-article,
+#semantic-aside {
+  flex: 1;
+  padding: 15px;
+  border-radius: 5px;
+  background: #eef;
+  text-align: center;
+  min-width: 200px;
+}
+
+/* Footer */
+#semantic-footer {
+  background: #0073e6;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.bottom-nav a {
+  text-decoration: none;
+  color: white;
+  background: #0073e6;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #0073e6;
+  color: white;
+  margin-top: 20px;
+}
+

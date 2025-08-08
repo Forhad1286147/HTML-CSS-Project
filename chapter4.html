@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 4: Semantic HTML</title>
+    <link rel="stylesheet" href="css/chapter4.css">
+</head>
+<body>
+    <header>
+        <h1>Chapter 4: Semantic HTML</h1>
+    </header>
+
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <main>
+        <section>
+            <h2>4.1 Semantic Elements</h2>
+
+            <h3>4.1.1 Blockquote (&lt;blockquote&gt;)</h3>
+            <p>Use &lt;blockquote&gt; to define quoted text.</p>
+            <div class="example">
+                <blockquote>
+                    "The only limit to our realization of tomorrow is our doubts of today." - Franklin D. Roosevelt
+                </blockquote>
+            </div>
+
+            <h3>4.1.2 Address (&lt;address&gt;)</h3>
+            <p>The &lt;address&gt; element defines contact information.</p>
+            <div class="example">
+                <address>
+                    Written by 'Md. Forhad Hossain'.<br>
+                    Visit us at: https://isdb-bisew.org/<br>
+                    Email: forhad121398@gmail.com
+                </address>
+            </div>
+
+            <h3>4.1.3 Details and Summary (&lt;details&gt; and &lt;summary&gt;)</h3>
+            <p>The &lt;details&gt; element creates a collapsible section.</p>
+            <section class="faq-section">
+              <h2>Frequently Asked Questions (FAQ)</h2>
+              <div class="faq-container">
+                  <details id="faq-course-name" class="faq-item">
+                      <summary>Course Name?</summary>
+                      <p>Cross Platform Apps using ASP.NET, Angular & React</p>
+                  </details>
+          
+                  <details id="faq-course-duration" class="faq-item">
+                      <summary>Course Duration?</summary>
+                      <p>8.5 months</p>
+                  </details>
+          
+                  <details id="faq-course-modules" class="faq-item">
+                      <summary>Number of Modules?</summary>
+                      <p>13</p>
+                  </details>
+          
+                  <details id="faq-course-qualification" class="faq-item">
+                      <summary>Required Qualifications?</summary>
+                      <p>Bachelor/Fazil/Master/Kamil</p>
+                  </details>
+              </div>
+          </section>
+          
+          
+
+            <h3>4.1.4 Figure and Figcaption (&lt;figure&gt; and &lt;figcaption&gt;)</h3>
+            <p>The &lt;figure&gt; element is used for self-contained content.</p>
+            <div class="example">
+                <figure>
+                    <img src="assets/images/chapter04_img/html.png" alt="object model tree structure of a typical HTML document">
+                    <figcaption>Tobject model tree structure of a typical HTML document</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>4.2 Semantic Layout Elements</h2>
+            <p>HTML5 introduced several semantic layout elements:</p>
+            <section id="semantic-layout-section" class="semantic-layout">
+              <h2>4.2 Semantic Layout Elements</h2>
+              <p>HTML5 introduced several semantic layout elements. Below is a structured example demonstrating their correct usage.</p>
+          
+              <div class="layout-container">
+                  <header id="semantic-header" class="layout-item">
+                      <h3>Header</h3>
+                      <p>This is the <code>&lt;header&gt;</code> section. It usually contains logos, navigation, or headings.</p>
+                  </header>
+          
+                  <nav id="semantic-nav" class="layout-item">
+                      <h3>Navigation</h3>
+                      <p>The <code>&lt;nav&gt;</code> section contains navigation links.</p>
+                      <ul>
+                          <li><a href="#">Home</a></li>
+                          <li><a href="#">About</a></li>
+                          <li><a href="#">Services</a></li>
+                          <li><a href="#">Contact</a></li>
+                      </ul>
+                  </nav>
+          
+                  <div id="semantic-main" class="main-content">
+                      <section id="semantic-section" class="layout-item">
+                          <h3>Section</h3>
+                          <p>The <code>&lt;section&gt;</code> element groups related content.</p>
+                      </section>
+          
+                      <article id="semantic-article" class="layout-item">
+                          <h3>Article</h3>
+                          <p>The <code>&lt;article&gt;</code> element represents independent, self-contained content.</p>
+                      </article>
+          
+                      <aside id="semantic-aside" class="layout-item">
+                          <h3>Aside</h3>
+                          <p>The <code>&lt;aside&gt;</code> section holds supplementary information.</p>
+                      </aside>
+                  </div>
+          
+                  <footer id="semantic-footer" class="layout-item">
+                      <h3>Footer</h3>
+                      <p>This is the <code>&lt;footer&gt;</code> section. It usually contains copyright info, links, or contact details.</p>
+                  </footer>
+              </div>
+          </section>
+          
+        </section>
+
+        <section>
+            <h2>4.3 Semantic Formatting Elements</h2>
+
+            <h3>4.3.1 Strong (&lt;strong&gt;)</h3>
+            <p>The &lt;strong&gt; tag makes text bold with emphasis.</p>
+            <div class="example">
+                <p><strong>Algorithm:</strong> A step-by-step procedure or formula for solving a problem. Algorithms are used for calculation, data processing, and automated reasoning tasks.</p>
+            </div>
+
+            <h3>4.3.2 Emphasized Text (&lt;em&gt;)</h3>
+            <p>The &lt;em&gt; tag italicizes text with emphasis.</p>
+            <div class="example">
+                <p>The computer was <em>born to solve problems</em> that did not exist before." - Bill Gates</p>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="chapter3.html">← Previous Chapter</a>
+        <a href="chapter5.html">Next Chapter →</a>
+    </nav>
+
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+</body>
+</html>

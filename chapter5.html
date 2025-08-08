@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 5: Web Forms</title>
+    <link rel="stylesheet" href="css/chapter5.css">
+</head>
+<body>
+    <header>
+        <h1>Chapter 5: Web Forms</h1>
+    </header>
+
+    <nav>
+      <select id="chapterDropdown" onchange="location = this.value;">
+          <option value="#" selected>Jump to Chapter</option>
+          <option value="home.html">Home Page: Index</option>
+          <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+          <option value="chapter2.html">Chapter 2: HTML Elements</option>
+          <option value="chapter3.html">Chapter 3: HTML Styles</option>
+          <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+          <option value="chapter5.html">Chapter 5: Web Forms</option>
+          <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+          <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+          <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+          <option value="chapter9.html">Chapter 9: HTML Events</option>
+          <option value="chapter10.html">Chapter 10: HTML APIs</option>
+          <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+          <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+          <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+          <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+          <option value="chapter15.html">Chapter 15: CSS Colors</option>
+          <option value="chapter16.html">Chapter 16: CSS Text</option>
+          <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+          <option value="chapter18.html">Chapter 18: CSS Display</option>
+          <option value="chapter19.html">Chapter 19: CSS Layout</option>
+          <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+          <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+          <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+      </select>
+    </nav>
+  
+
+    <main>
+        <section id="web-form" class="form-section">
+            <h2>5.1 HTML FORM ELEMENTS</h2>
+
+            <form class="form-container">
+                <!-- Fieldset for Personal Information -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <div class="form-group">
+                        <label for="full-name">Full Name:</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password">
+                    </div>
+                </fieldset>
+
+                <!-- Fieldset for Additional Information -->
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <div class="form-group">
+                        <label for="comments">Bio:</label>
+                        <textarea id="comments" name="comments" rows="4" placeholder="Enter your bio"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Select Country:</label>
+                        <select id="country" name="country">
+                            <option value="bd">Bangladesh</option>
+                            <option value="uk">UK</option>
+                            <option value="canada">Canada</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">Choose a City:</label>
+                        <input list="cities" name="city" id="city">
+                        <datalist id="cities">
+                            <option value="Dhaka">
+                            <option value="New York">
+                            <option value="Toronto">
+                            <option value="Chittagong">
+                        </datalist>
+                    </div>
+                </fieldset>
+
+                <!-- Buttons -->
+                <div class="form-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+            </form>
+        </section>
+
+        </section>
+
+        <h2>5.2 HTML FORM ELEMENTS</h2> 
+
+            <section id="trainee-form" class="form-section">
+                <h2>Complete Trainee Registration</h2>
+    
+                <form class="form-container" action="#" method="POST">
+                    
+                    <!-- Personal Information -->
+                    <fieldset>
+                        <legend>Personal Information</legend>
+    
+                        <div class="form-group">
+                            <label for="full-name">Full Name:</label>
+                            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input type="number" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="password">Password:</label>
+                            <input type="password" id="password" name="password" placeholder="Create a password">
+                        </div>
+                        
+                    </fieldset>
+    
+                    <!-- Course Selection -->
+                    <fieldset>
+                        <legend>Course Preferences</legend>
+    
+                        <div class="form-group">
+                            <label>Select Your Preferred Course:</label>
+                            <select name="course" id="course">
+                                <option value="web-development">Web Development</option>
+                                <option value="software-engineering">Graphics Design</option>
+                                <option value="networking">Networking</option>
+                                <option value="cybersecurity">Cybersecurity</option>
+                            </select>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="experience">Experience Level:</label>
+                            <input type="range" id="experience" name="experience" min="0" max="10">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="preferred-color">Preferred Theme Color:</label>
+                            <input type="color" id="preferred-color" name="preferred-color">
+                        </div>
+                    </fieldset>
+    
+                    <!-- Additional Details -->
+                    <fieldset>
+                        <legend>Additional Information</legend>
+    
+                        <div class="form-group">
+                            <label for="dob">Date of Birth:</label>
+                            <input type="date" id="dob" name="dob">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="preferred-time">Preferred Learning Time:</label>
+                            <input type="time" id="preferred-time" name="preferred-time">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="course-start">Course Start Date & Time:</label>
+                            <input type="datetime-local" id="course-start" name="course-start">
+                        </div>
+    
+                        <!-- Radio Button Group -->
+                        <div class="form-group radio-group">
+                            <label>Do you have a personal laptop?</label>
+                            <div class="option-container">
+                                <div>
+                                    <label for="laptop-yes">Yes</label>
+                                    <input type="radio" id="laptop-yes" name="laptop" value="yes">
+                                </div>
+                                <div>
+                                    <label for="laptop-no">No</label>
+                                    <input type="radio" id="laptop-no" name="laptop" value="no">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Checkbox Group -->
+                        <div class="form-group checkbox-group">
+                            <label for="agree">I agree to the terms and conditions</label>
+                            <input type="checkbox" id="agree" name="agree">
+                        </div>
+
+                        
+                    </fieldset>
+    
+                    <!-- File Upload -->
+                    <fieldset>
+                        <legend>Upload Documents</legend>
+    
+                        <div class="form-group">
+                            <label for="resume">Upload Resume:</label>
+                            <input type="file" id="resume" name="resume">
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="photo">Upload Profile Picture:</label>
+                            <input type="file" id="photo" name="photo">
+                        </div>
+                    </fieldset>
+    
+                    <!-- Buttons -->
+                    <div class="form-buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </div>
+    
+                </form>
+            </section>
+
+            <h2>5.3 HTML INPUT ATTRIBUTES</h2>
+            <section id="student-form" class="form-section">
+                <h2>Register for the Course</h2>
+    
+                <form class="form-container" action="#" method="POST">
+    
+                    <!-- Personal Details -->
+                    <fieldset>
+                        <legend>Student Information</legend>
+    
+                        <div class="form-group">
+                            <label for="first-name">First Name:</label>
+                            <input type="text" id="first-name" name="first-name" placeholder="Enter first name" autofocus required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="last-name">Last Name:</label>
+                            <input type="text" id="last-name" name="last-name" placeholder="Enter last name" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="institution">Institution Name:</label>
+                            <input type="text" id="institution" name="institution" placeholder="Enter institution name" autocomplete="on" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="round">Round:</label>
+                            <input type="text" id="round" name="round" value="Round - 63" readonly>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="course">Course:</label>
+                            <input type="text" id="course" name="course" value="ASP.NET" disabled>
+                        </div>
+    
+                    </fieldset>
+    
+                    <!-- Course Details -->
+                    <fieldset>
+                        <legend>Course Details</legend>
+    
+                        <div class="form-group">
+                            <label for="class-time">Preferred Class Time:</label>
+                            <select id="class-time" name="class-time" size="3">
+                                <option value="morning">Morning (9 AM - 1 PM)</option>
+                                <option value="afternoon">Afternoon (3 PM - 7 PM)</option>
+                                
+                            </select>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="additional-skills">Additional Skills:</label>
+                            <select id="additional-skills" name="skills" multiple>
+                                <option value="html">HTML</option>
+                                <option value="css">CSS</option>
+                                <option value="javascript">JavaScript</option>
+                                <option value="sql">SQL</option>
+                                <option value="csharp">C#</option>
+                            </select>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="experience">Programming Experience (Years):</label>
+                            <input type="number" id="experience" name="experience" min="0" max="20" step="2">
+                        </div>
+    
+                        <div class="form-group">
+                            <label>Course Overview:</label>
+                            <iframe src="https://apply.idb-bisew.info/Home/CourseDeatils/3#cs" width="800" height="400"></iframe>
+                        </div>
+    
+                    </fieldset>
+    
+                    <!-- Submit Section -->
+                    <div class="form-buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset">Reset</button>
+                    </div>
+    
+                </form>
+            </section>
+
+    </main>
+    <nav class="bottom-nav">
+        <a href="chapter4.html">← Previous Chapter</a>
+        <a href="chapter6.html">Next Chapter →</a>
+    </nav>
+
+
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+</body>
+</html>

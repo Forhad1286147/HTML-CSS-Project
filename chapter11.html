@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 11: Getting to Know CSS</title>
+    <link rel="stylesheet" href="css/chapter11.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Chapter 11: Getting to Know CSS</h1>
+    </header>
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <section id="css-syntax">
+        <h2>11.1 CSS Syntax</h2>
+        <p class="example">This is an example of CSS syntax. The CSS rule sets the color to blue and the font size to 20px.</p>
+    </section>
+
+    <section id="comments-in-css">
+        <h2>11.2 Comments in CSS</h2>
+        <p>Comments in CSS are written inside <code>/* ... */</code> and are not rendered by the browser.</p>
+    </section>
+
+    <section id="css-units">
+        <h2>11.3 CSS Units</h2>
+
+        <h3>11.3.1 Absolute Lengths</h3>
+        <div class="absolute-lengths">This div has an absolute length of 100px by 100px.</div>
+
+        <h3>11.3.2 Relative Lengths</h3>
+        <p class="relative-lengths-em">This text uses em units for font size.</p>
+        <p class="relative-lengths-rem">This text uses rem units for font size.</p>
+    </section>
+
+    <section id="shorthand-properties">
+        <h2>11.4 Shorthand Properties</h2>
+        <div class="shorthand-properties">This div uses CSS shorthand properties for margin, padding, font, and border.</div>
+    </section>
+
+    <section id="where-do-we-put-css">
+        <h2>11.5 Where Do We Put Our CSS?</h2>
+
+        <h3>11.5.1 Inline CSS</h3>
+        <p style="color: red; font-weight: bold;">This is an example of inline CSS.</p>
+
+        <h3>11.5.2 Internal CSS</h3>
+        <p class="internal-css">This is an example of internal CSS.</p>
+
+        <h3>11.5.3 External CSS</h3>
+        <p>External CSS is linked using the <code>&lt;link&gt;</code> element in the <code>&lt;head&gt;</code> section. For example:</p>
+        <pre><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></pre>
+    </section>
+
+    <section id="user-agent-style-sheets">
+        <h2>11.6 User Agent Style Sheets</h2>
+        <p>User Agent Style Sheets are default styles provided by the browser. These styles can be overridden by the user's own CSS.</p>
+    </section>
+    <nav class="bottom-nav">
+        <a href="chapter8.html">← Previous Chapter</a>
+        <a href="chapter12.html">Next Chapter →</a>
+    </nav>
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+
+</body>
+</html>

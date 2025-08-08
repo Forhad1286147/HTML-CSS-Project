@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 6: Multimedia Examples</title>
+    <link rel="stylesheet" href="css/chapter6.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chapter 6: Multimedia Examples</h1>
+    </header>
+
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <!-- Example 1: Audio with source element -->
+    <section>
+        <h2>Example 1: Audio with Source Element</h2>
+        <audio controls autoplay loop>
+            <source src="media/sample-9s.mp3" type="audio/ogg" />
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <!-- Example 2: Audio with src attribute -->
+    <section>
+        <h2>Example 2: Audio with Src Attribute</h2>
+        <audio controls autoplay loop src="media/sample-9s.mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <!-- Example 3: Video without source element -->
+    <section>
+        <h2>Example 3: Video without Source Element</h2>
+        <video controls autoplay loop>
+            <source src="media/2278095-hd_1920_1080_30fps.mp4" type="video/mp4" />
+            Your browser does not support the video element.
+        </video>
+    </section>
+
+    <!-- Example 4: Video with multiple source elements -->
+    <section>
+        <h2>Example 4: Video with Multiple Source Elements</h2>
+        <video width="320" height="240" autoplay>
+            <source src="https://www.w3schools.com/html/html5_video.asp" type="video/mp4" />
+            
+        </video>
+    </section>
+    <nav class="bottom-nav">
+        <a href="chapter5.html">← Previous Chapter</a>
+        <a href="chapter7.html">Next Chapter →</a>
+    </nav>
+
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+
+</body>
+</html>

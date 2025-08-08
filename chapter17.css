@@ -1,0 +1,147 @@
+header {
+    background: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+.bg-color {
+    background-color: lightblue;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.bg-image {
+    background-image: url(image/huse-2.jpg);
+    background-size: cover;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-repeat {
+    background-image: url(image/art\ house.jpg);
+    background-repeat: repeat;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-position {
+    background-image: url(image/art\ house.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-size {
+    background-image: url(image/Tin\ house.jpg);
+    background-size: contain;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-shorthand {
+    background: lightcoral url('https://www.isdb.bd.com') no-repeat right top;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-clip {
+    background-image: url('https://www.isdb.bd.com');
+    background-clip: content-box;
+    padding: 20px;
+    border: 5px solid black;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-origin {
+    background-image: url('https://www.isdb.bd.com');
+    background-origin: border-box;
+    padding: 20px;
+    border: 5px solid black;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bg-attachment {
+    background-image: url('https://www.isdb.bd.com');
+    background-attachment: fixed;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.linear-gradient {
+    background: linear-gradient(to right, red, yellow);
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.repeating-linear-gradient {
+    background: repeating-linear-gradient(45deg, red, yellow 10%, green 20%);
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.radial-gradient {
+    background: radial-gradient(circle, red, yellow, green);
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.repeating-radial-gradient {
+    background: repeating-radial-gradient(circle, red, yellow 10%, green 15%);
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.sprite {
+    width: 50px;
+    height: 50px;
+    background: url(image/art\ house.jpg) no-repeat;
+}
+
+.sprite-1 {
+    background-position: 0 0;
+}
+
+.sprite-2 {
+    background-position: -50px 0;
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+  
+.bottom-nav a {
+    text-decoration: none;
+    color: white;
+    background: #0073e6;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+  
+.bottom-nav a:hover {
+    background: #005bb5;
+}
+  
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0073e6;
+    color: white;
+    margin-top: 20px;
+}

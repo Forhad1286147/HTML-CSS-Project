@@ -1,0 +1,70 @@
+header {
+    background: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+:root {
+    --main-color: lightblue;
+    --padding-size: 10px;
+}
+.variable-example {
+    background-color: var(--main-color);
+    padding: var(--padding-size);
+    margin-bottom: 10px;
+}
+
+
+.calculation-example {
+    width: calc(100% - 20px);
+    height: calc(80vh - 80px);
+    background-color: lightcoral;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+body {
+    counter-reset: section;
+}
+.counter-example::before {
+    counter-increment: section;
+    content: "Section " counter(section) ". ";
+    font-weight: bold;
+}
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+  
+.bottom-nav a {
+    text-decoration: none;
+    color: white;
+    background: #0073e6;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+  
+.bottom-nav a:hover {
+    background: #005bb5;
+}
+  
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0073e6;
+    color: white;
+    margin-top: 20px;
+}

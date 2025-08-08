@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 3: HTML Styles</title>
+    <link rel="stylesheet" href="css/chapter3.css">
+</head>
+<body>
+    <header>
+        <h1>Chapter 3: HTML Styles</h1>
+    </header>
+
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <main>
+        <section>
+            <h2>3.1 Formatting Elements</h2>
+
+            <h3>3.1.1 Bold Text (&lt;b&gt;)</h3>
+            <p>Use the &lt;b&gt; tag to make text bold.</p>
+            <div class="example">
+                <p>This is <b>bold text</b>.</p>
+            </div>
+
+            <h3>3.1.2 Italic Text (&lt;i&gt;)</h3>
+            <p>Use the &lt;i&gt; tag to italicize text.</p>
+            <div class="example">
+                <p>This is <i>italic text</i>.</p>
+            </div>
+
+            <h3>3.1.3 Underlined and Inserted Text (&lt;u&gt; or &lt;ins&gt;)</h3>
+            <p>Use &lt;u&gt; for underlined text or &lt;ins&gt; for inserted text.</p>
+            <div class="example">
+                <p>This is <u>underlined text</u>.</p>
+                <p>This is <ins>inserted text</ins>.</p>
+            </div>
+
+            <h3>3.1.4 Strikethrough and Deleted Text (&lt;s&gt; or &lt;del&gt;)</h3>
+            <p>Use &lt;s&gt; for strikethrough or &lt;del&gt; for deleted text.</p>
+            <div class="example">
+                <p>This is <s>strikethrough text</s>.</p>
+                <p>This is <del>deleted text</del>.</p>
+            </div>
+
+            <h3>3.1.5 Highlighted Text (&lt;mark&gt;)</h3>
+            <p>Use the &lt;mark&gt; tag to highlight text.</p>
+            <div class="example">
+                <p>This is <mark>highlighted text</mark>.</p>
+            </div>
+
+            <h3>3.1.6 Subscript and Superscript (&lt;sub&gt; and &lt;sup&gt;)</h3>
+            <p>Use &lt;sub&gt; for subscript and &lt;sup&gt; for superscript text.</p>
+            <div class="example">
+                <p>H<sub>2</sub>O (Water Formula)</p>
+                <p>X<sup>2</sup> (Mathematical Expression)</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>3.2 HTML Style Attribute</h2>
+            <p>The <code>style</code> attribute allows inline styling of elements.</p>
+            <div class="example">
+                <p style="color: red;">This text is red.</p>
+                <p style="background-color: yellow;">This text has a yellow background.</p>
+                <p style="font-size: 20px;">This text is 20px in size.</p>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="chapter2.html">← Previous Chapter</a>
+        <a href="chapter4.html">Next Chapter →</a>
+    </nav>
+
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+</body>
+</html>

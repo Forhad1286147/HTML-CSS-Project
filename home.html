@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML &  CSS</title>
+    <link rel="stylesheet" href="css/home.css">
+   
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="image/To-Let logo.jpg" alt="Logo">
+                <span>To-Let </span>
+            </div>
+           <div>
+            <h3>Personal Information</h3> 
+            <p><strong>Name:</strong>Md. Forhad Hossain</p>
+            <p><strong>Batch:</strong> CS/PNTL-M/63/01</p>
+            <p><strong>ID:</strong> 1286147</p>
+            <p><strong>Project:</strong> HTML</p> 
+           </div>
+        </nav>
+    </header>
+
+    <!-- Chapter Section -->
+    <section id="chapters">
+        <h2>Index</h2>
+        <div class="chapter-container">
+            <!-- Dynamically generate 22 chapter boxes -->
+            <script>
+                for (let i = 1; i <= 22; i++) {
+                    document.write(`
+                        <div class="chapter-box">
+                            <a href="chapter${i}.html">Chapter ${i}</a>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </section>
+    <nav class="bottom-nav">
+        <a href="chapter1.html">Next Chapter →</a>
+    </nav>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Md. Forhad Hossain, ID 1286147</p>
+    </footer>
+
+</body>
+</html>

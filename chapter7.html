@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 7: SVG Graphics</title>
+    <link rel="stylesheet" href="css/chapter7.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        section {
+            margin: 20px 0;
+        }
+        h1, h2, h3, h4 {
+            margin-top: 20px;
+        }
+        svg {
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chapter 7: SVG Graphics</h1>
+    </header>
+    <nav>
+        <select id="chapterDropdown" onchange="location = this.value;">
+            <option value="#" selected>Jump to Chapter</option>
+            <option value="home.html">Home Page: Index</option>
+            <option value="chapter1.html">Chapter 1: Getting to Know HTML</option>
+            <option value="chapter2.html">Chapter 2: HTML Elements</option>
+            <option value="chapter3.html">Chapter 3: HTML Styles</option>
+            <option value="chapter4.html">Chapter 4: Semantic HTML</option>
+            <option value="chapter5.html">Chapter 5: Web Forms</option>
+            <option value="chapter6.html">Chapter 6: HTML Multimedia</option>
+            <option value="chapter7.html">Chapter 7: HTML Graphics</option>
+            <option value="chapter8.html">Chapter 8: HTML Advanced</option>
+            <option value="chapter9.html">Chapter 9: HTML Events</option>
+            <option value="chapter10.html">Chapter 10: HTML APIs</option>
+            <option value="chapter11.html">Chapter 11: Getting to Know CSS</option>
+            <option value="chapter12.html">Chapter 12: CSS Selectors</option>
+            <option value="chapter13.html">Chapter 13: CSS Cascading</option>
+            <option value="chapter14.html">Chapter 14: CSS Box Model</option>
+            <option value="chapter15.html">Chapter 15: CSS Colors</option>
+            <option value="chapter16.html">Chapter 16: CSS Text</option>
+            <option value="chapter17.html">Chapter 17: CSS Backgrounds</option>
+            <option value="chapter18.html">Chapter 18: CSS Display</option>
+            <option value="chapter19.html">Chapter 19: CSS Layout</option>
+            <option value="chapter20.html">Chapter 20: CSS Transitions & Animations</option>
+            <option value="chapter21.html">Chapter 21: Advanced CSS</option>
+            <option value="chapter22.html">Chapter 22: Responsive CSS</option>
+        </select>
+    </nav>
+
+    <section id="svg-rectangle">
+        <h2>7.1.1 SVG Rectangle</h2>
+        <svg width="120" height="120">
+            <rect x="12" y="20" width="100" height="80" style="fill:blue;stroke:black;stroke-width:2;" />
+        </svg>
+        <svg width="120" height="120">
+          <rect x="8" y="12" width="100" height="80" rx="10" ry="10" style="fill:blue;stroke:black;stroke-width:2;" />
+      </svg>
+    </section>
+
+    <section id="svg-circle">
+        <h2>7.1.2 SVG Circle</h2>
+        <svg width="300" height="200">
+            <circle cx="150" cy="100" r="80" style="fill:red;stroke:black;stroke-width:2;" />
+        </svg>
+    </section>
+
+    <section id="svg-ellipse">
+        <h2>7.1.3 SVG Ellipse</h2>
+        <svg width="200" height="100">
+            <ellipse cx="100" cy="50" rx="80" ry="40" style="fill:yellow;stroke:black;stroke-width:2;" />
+        </svg>
+    </section>
+
+    <section id="svg-line">
+        <h2>7.1.4 SVG Line</h2>
+        <svg width="200" height="100">
+            <line x1="10" y1="10" x2="190" y2="90" style="stroke:black;stroke-width:2;" />
+        </svg>
+    </section>
+
+    <section id="svg-polyline">
+        <h2>7.1.5 SVG Polyline</h2>
+        <svg width="200" height="100">
+            <polyline points="0,100 50,25 50,75 100,0" style="fill:none;stroke:black;stroke-width:2;" />
+        </svg>
+    </section>
+
+    <section id="svg-polygon">
+        <h2>7.1.6 SVG Polygon</h2>
+        <svg width="200" height="100">
+            <polygon points="100,10 40,198 190,78 10,78 160,198" style="fill:lime;stroke:purple;stroke-width:1;" />
+        </svg>
+    </section>
+
+    <section id="svg-path">
+        <h2>7.1.7 SVG Path</h2>
+        <svg width="100" height="100">
+            <path d="M10 10 H 90 V 90 H 10 Z" style="fill:none;stroke:black;stroke-width:2;" />
+        </svg>
+    </section>
+
+    <section id="svg-text">
+        <h2>7.1.8 SVG Text</h2>
+        <svg width="200" height="100">
+            <text x="10" y="50" style="fill:black;font-size:24px;">Hello SVG</text>
+        </svg>
+    </section>
+
+    <section id="svg-link">
+        <h2>7.1.9 SVG Link</h2>
+        <svg width="200" height="100">
+            <a href="https://www.isdb.bd.com">
+                <text x="10" y="50" style="fill:blue;text-decoration:underline;">www.isdb.bd.com</text>
+            </a>
+        </svg>
+    </section>
+
+    <section id="svg-stroke">
+        <h2>7.1.10 SVG Stroke</h2>
+
+        <h3>7.1.10.1 Stroke Color</h3>
+        <svg width="120" height="120">
+            <circle cx="60" cy="60" r="50" style="fill:none;stroke:green;stroke-width:2;" />
+        </svg>
+
+        <h3>7.1.10.2 Stroke Width</h3>
+        <svg width="100" height="100">
+            <circle cx="50" cy="50" r="40" style="fill:none;stroke:blue;stroke-width:5;" />
+        </svg>
+
+        <h3>7.1.10.3 Stroke Ending</h3>
+        <svg width="200" height="120">
+            <line x1="10" y1="10" x2="190" y2="10" style="stroke:black;stroke-width:5;stroke-linecap:round;" />
+        </svg>
+
+        <h3>7.1.10.4 Dash Stroke</h3>
+        <svg width="220" height="150">
+            <line x1="10" y1="10" x2="190" y2="10" style="stroke:black;stroke-width:5;stroke-dasharray:5,5;" />
+            
+        </svg>
+    </section>
+
+    <section id="svg-gradients">
+        <h2>7.1.11 SVG Gradients</h2>
+
+        <h3>7.1.11.1 Linear Gradient</h3>
+        <svg width="250" height="150">
+            <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:rgb(255,255,0);stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:rgb(255,0,0);stop-opacity:1" />
+                </linearGradient>
+            </defs>
+            <rect x="10" y="10" width="180" height="80" style="fill:url(#grad1);" />
+        </svg>
+
+        <h3>7.1.11.2 Radial Gradient</h3>
+        <svg width="250" height="150">
+            <defs>
+                <radialGradient id="grad2" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+                    <stop offset="0%" style="stop-color:rgb(255,255,0);stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:rgb(255,0,0);stop-opacity:1" />
+                </radialGradient>
+            </defs>
+            <rect x="10" y="10" width="180" height="80" style="fill:url(#grad2);" />
+        </svg>
+    </section>
+
+    <section id="svg-filters">
+        <h2>7.1.12 SVG Filters</h2>
+        <svg width="300" height="150">
+            <defs>
+                <filter id="f1" x="0" y="0" width="200%" height="200%">
+                    <feOffset result="offOut" in="SourceGraphic" dx="20" dy="20" />
+                    <feGaussianBlur result="blurOut" in="offOut" stdDeviation="10" />
+                    <feBlend in="SourceGraphic" in2="blurOut" mode="normal" />
+                </filter>
+            </defs>
+            <rect x="10" y="10" width="180" height="80" style="fill:blue;filter:url(#f1);" />
+        </svg>
+    </section>
+   
+    <section id="draw-text">
+        <h2>7.2.1 Draw Text</h2>
+        <canvas id="textCanvas" width="400" height="100"></canvas>
+        <script>
+            const textCanvas = document.getElementById('textCanvas');
+            const textCtx = textCanvas.getContext('2d');
+            textCtx.font = '30px Arial';
+            textCtx.fillText('Hello Canvas', 50, 50);
+        </script>
+    </section>
+
+    <section id="draw-lines">
+        <h2>7.2.2 Draw Lines</h2>
+        <canvas id="lineCanvas" width="400" height="100"></canvas>
+        <script>
+            const lineCanvas = document.getElementById('lineCanvas');
+            const lineCtx = lineCanvas.getContext('2d');
+            lineCtx.beginPath();
+            lineCtx.moveTo(50, 50);
+            lineCtx.lineTo(200, 50);
+            lineCtx.stroke();
+        </script>
+    </section>
+
+    <section id="draw-circles">
+        <h2>7.2.3 Draw Circles</h2>
+        <canvas id="circleCanvas" width="400" height="100"></canvas>
+        <script>
+            const circleCanvas = document.getElementById('circleCanvas');
+            const circleCtx = circleCanvas.getContext('2d');
+            circleCtx.beginPath();
+            circleCtx.arc(100, 50, 40, 0, 2 * Math.PI);
+            circleCtx.stroke();
+        </script>
+    </section>
+
+    <section id="draw-rectangles">
+        <h2>7.2.4 Draw Rectangles</h2>
+        <canvas id="rectCanvas" width="400" height="100"></canvas>
+        <script>
+            const rectCanvas = document.getElementById('rectCanvas');
+            const rectCtx = rectCanvas.getContext('2d');
+            rectCtx.fillStyle = 'blue';
+            rectCtx.fillRect(50, 20, 100, 50);
+        </script>
+    </section>
+    <section>
+        <h2>7.2.5 Draw Gradients</h2>
+    <h3>7.2.5.1 Linear Gradient</h3>
+    <canvas id="linearGradientCanvas" width="400" height="200"></canvas>
+    
+    <h3>7.2.5.2 Radial Gradient</h3>
+    <canvas id="radialGradientCanvas" width="400" height="200"></canvas>
+    
+    <h2>7.2.6 Draw Images</h2>
+    <canvas id="imageCanvas" width="400" height="200"></canvas>
+    
+    <script>
+        // Linear Gradient
+        const linearCanvas = document.getElementById('linearGradientCanvas');
+        const linearCtx = linearCanvas.getContext('2d');
+        const linearGradient = linearCtx.createLinearGradient(0, 0, 400, 0);
+        linearGradient.addColorStop(0, 'red');
+        linearGradient.addColorStop(1, 'blue');
+        linearCtx.fillStyle = linearGradient;
+        linearCtx.fillRect(0, 0, 400, 200);
+        
+        // Radial Gradient
+        const radialCanvas = document.getElementById('radialGradientCanvas');
+        const radialCtx = radialCanvas.getContext('2d');
+        const radialGradient = radialCtx.createRadialGradient(200, 100, 20, 200, 100, 100);
+        radialGradient.addColorStop(0, 'yellow');
+        radialGradient.addColorStop(1, 'green');
+        radialCtx.fillStyle = radialGradient;
+        radialCtx.fillRect(0, 0, 400, 200);
+        
+        // Draw Image
+        const imageCanvas = document.getElementById('imageCanvas');
+        const imageCtx = imageCanvas.getContext('2d');
+        const img = new Image();
+        img.src = 'image/To-Let logo.jpg'; // Placeholder image
+        img.onload = function() {
+            imageCtx.drawImage(img, 0, 0, 400, 200);
+        };
+    </script>
+    </section>
+    <nav class="bottom-nav">
+        <a href="chapter6.html">← Previous Chapter</a>
+        <a href="chapter8.html">Next Chapter →</a>
+    </nav>
+    <footer>
+        <p>&copy; Footer</p>
+    </footer>
+
+</body>
+</html>

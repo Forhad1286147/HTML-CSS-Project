@@ -1,0 +1,169 @@
+header {
+    background: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+p {
+    color: rgb(73, 170, 60);
+    border: 1px solid black;
+    font-size: 16px;
+    font-family: "Helvetica Neue", "Segoe UI", sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    font-variant: small-caps;
+}
+
+p {
+    text-decoration: underline rgb(220, 235, 12) wavy 1px;
+}
+
+.p1 {
+    text-decoration-style: double;
+}
+
+.p2 {
+    text-decoration-style: dotted;
+}
+
+.p3 {
+    text-decoration-style: dashed;
+}
+
+.p4 {
+    text-decoration-style: wavy;
+}
+
+p {
+    text-transform: capitalize;
+}
+
+p {
+    white-space: pre-wrap;
+}
+
+.test-clip {
+    white-space: nowrap;
+    width: 200px;
+    border: 1px solid #000000;
+    overflow: hidden;
+    text-overflow: clip;
+}
+
+.test-ellipsis {
+    white-space: nowrap;
+    width: 200px;
+    border: 1px solid #000000;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.test-word-wrap {
+    width: 200px;
+    border: 1px solid #000000;
+    word-wrap: break-word;
+}
+
+p[class] {
+    width: 140px;
+    border: 1px solid #000000;
+}
+
+.test-keep-all {
+    word-break: keep-all;
+}
+
+.test-break-word {
+    word-break: break-word;
+}
+
+.test-break-all {
+    word-break: break-all;
+}
+
+
+.test-one {
+    letter-spacing: -1px;
+    text-align: justify;
+    text-indent: 30px;
+}
+
+.test-two {
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.test-three {
+    text-align: right;
+}
+
+.test {
+    text-indent: 30px;
+}
+
+
+.test-one {
+    line-height: 80%; 
+}
+
+.test-two {
+    line-height: 2.3; 
+}
+
+
+div {
+    height: 100px;
+    border: 1px solid black;
+}
+
+span {
+    line-height: 40px;
+}
+
+
+@font-face {
+    font-family: "Dyna Puff";
+    src: url(DynaPuff-Regular.ttf);
+}
+
+p {
+    font-family: "Dyna Puff";
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+  
+.bottom-nav a {
+    text-decoration: none;
+    color: white;
+    background: #0073e6;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+  
+.bottom-nav a:hover {
+    background: #005bb5;
+}
+  
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0073e6;
+    color: white;
+    margin-top: 20px;
+}

@@ -1,0 +1,153 @@
+header {
+    background: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.basic-transition {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    transition: background-color 2s;
+}
+.basic-transition:hover {
+    background-color: lightcoral;
+}
+
+.transition-delay {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    transition: background-color 2s 1s; /* 1s delay */
+}
+.transition-delay:hover {
+    background-color: lightpink;
+}
+
+.transition-timing {
+    width: 100px;
+    height: 100px;
+    background-color: lightyellow;
+    transition: background-color 2s ease-in-out;
+}
+.transition-timing:hover {
+    background-color: lightgray;
+}
+
+.shorthand-transition {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    transition: background-color 2s, transform 2s;
+}
+.shorthand-transition:hover {
+    background-color: lightcoral;
+    transform: rotate(45deg);
+}
+
+@keyframes two-step {
+    from {
+        background-color: lightblue;
+    }
+    to {
+        background-color: lightcoral;
+    }
+}
+.two-step-animation {
+    width: 100px;
+    height: 100px;
+    animation: two-step 2s infinite alternate;
+}
+
+@keyframes multiple-steps {
+    0% {
+        background-color: lightblue;
+        transform: translateX(0);
+    }
+    50% {
+        background-color: lightcoral;
+        transform: translateX(50px);
+    }
+    100% {
+        background-color: lightgreen;
+        transform: translateX(0);
+    }
+}
+.multiple-keyframes {
+    width: 100px;
+    height: 100px;
+    animation: multiple-steps 4s infinite;
+}
+
+.animation-delay {
+    width: 100px;
+    height: 100px;
+    background-color: lightyellow;
+    animation: two-step 2s 1s infinite alternate;
+}
+
+.animation-iteration {
+    width: 100px;
+    height: 100px;
+    background-color: lightgray;
+    animation: two-step 2s infinite; 
+}
+
+.animation-direction {
+    width: 100px;
+    height: 100px;
+    background-color: lightpink;
+    animation: two-step 2s infinite alternate-reverse;
+}
+
+.animation-timing {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    animation: two-step 2s infinite alternate ease-in-out;
+}
+
+.shorthand-animation {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    animation: two-step 2s infinite alternate ease-in-out;
+}
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+  
+.bottom-nav a {
+    text-decoration: none;
+    color: white;
+    background: #0073e6;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+  
+.bottom-nav a:hover {
+    background: #005bb5;
+}
+  
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #0073e6;
+    color: white;
+    margin-top: 20px;
+}
